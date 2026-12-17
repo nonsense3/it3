@@ -32,12 +32,17 @@ Concatenated string: Hello World
 
 ```text
 The program joins two input strings using the + operator.
-Step Current Data Value / Operation Logic
-1 first Hello Stores the first string.
-2 second World Stores the second string.
-3 first + " " + second Hello World Combines the strings with a
-space.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | first | Hello | Stores the first string. |
+| 2 | second | World | Stores the second string. |
+| 3 | first + " " + second | Hello World | Combines the strings with a space. |
+
+```text
 1. The string header supports the string data type.
 2. getline reads each complete input line.
 3. The + operator concatenates the strings with a space between them.

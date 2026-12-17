@@ -31,12 +31,18 @@ After swapping: 20 10
 
 ```text
 The program swaps two numbers using a temporary variable.
-Step Current Data Value / Operation Logic
-1 a = 10, b = 20 Initial values The two input values are stored.
-2 temp = a temp = 10 The value of a is temporarily stored.
-3 a = b a = 20 The value of b is assigned to a.
-4 b = temp b = 10 The original value of a is assigned to b.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | a = 10, b = 20 | Initial values | The two input values are stored. |
+| 2 | temp = a | temp = 10 | The value of a is temporarily stored. |
+| 3 | a = b | a = 20 | The value of b is assigned to a. |
+| 4 | b = temp | b = 10 | The original value of a is assigned to b. |
+
+```text
 1. The variables a, b, and temp are declared.
 2. The user enters two numbers.
 3. temp stores the original value of a so it is not lost.

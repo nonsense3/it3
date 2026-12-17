@@ -32,12 +32,18 @@ Fibonacci series: 0 1 1 2 3 5 8
 ```text
 The function printFibonacci() prints each Fibonacci number by adding the previous
 two terms.
-Step Current Data Value / Operation Logic
-1 a = 0, b = 1 0, 1 Sets the initial terms.
-2 next = a + b 1 Computes the next value.
-3 a = b; b = next 1, 1 Shifts the values for the next
-iteration.
-4 Repeat for n terms 0 1 1 2 3 5 8 Prints the required series.
+```
+
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | a = 0, b = 1 | 0, 1 | Sets the initial terms. |
+| 2 | next = a + b | 1 | Computes the next value. |
+| 3 | a = b; b = next | 1, 1 | Shifts the values for the next iteration. |
+| 4 | Repeat for n terms | 0 1 1 2 3 5 8 | Prints the required series. |
+
+```text
 1. The user enters the number of terms.
 2. The printFibonacci() function uses a loop, without recursion.
 3. Each iteration prints a and updates the two stored values.

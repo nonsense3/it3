@@ -34,18 +34,20 @@ Second largest element = 32
 ```text
 Consider the following array:
 Array: 10, 25, 7, 45, 32, 18
-Step Current
-Data
-Largest Second
-Largest
-Logic
-1 10 10 10 First value is assigned initially
-2 25 25 10 25 > 10, so 10 becomes second largest
-3 7 25 10 7 is smaller than 10, no change
-4 45 45 25 45 > 25, so 25 becomes second largest
-5 32 45 32 32 < 45 but 32 > 25, so second largest = 32
-6 18 45 32 18  32, so no change
+```
 
+### Working table
+
+| Step | Current Data | Largest | Second Largest | Logic |
+| --- | --- | --- | --- | --- |
+| 1 | 10 | 10 | 10 | First value is assigned initially |
+| 2 | 25 | 25 | 10 | 25 &gt; 10, so 10 becomes second largest |
+| 3 | 7 | 25 | 10 | 7 is smaller than 10, no change |
+| 4 | 45 | 45 | 25 | 45 &gt; 25, so 25 becomes second largest |
+| 5 | 32 | 45 | 32 | 32 &lt; 45 but 32 &gt; 25, so second largest = 32 |
+| 6 | 18 | 45 | 32 | 18 32, so no change |
+
+```text
 1. First element = 10
 Largest = 10
 1. Second Largest = 10

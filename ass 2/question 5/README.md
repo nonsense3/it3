@@ -31,11 +31,17 @@ The integer value is: 25
 
 ```text
 The program reads an integer value using cin and prints it using cout.
-Step Current Data Value / Operation Logic
-1 int num Declares an integer variable.
-2 cin >> num Reads an integer from the user.
-3 cout << num Prints the entered integer.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | int num | Declares an integer variable. |  |
+| 2 | cin &gt;&gt; num | Reads an integer from the user. |  |
+| 3 | cout &lt;&lt; num | Prints the entered integer. |  |
+
+```text
 1. The variable num is declared as an integer.
 2. The program asks the user to enter an integer.
 3. cin reads the value and stores it in num.

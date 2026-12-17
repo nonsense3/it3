@@ -31,11 +31,17 @@ The year is a Leap Year
 ```text
 -
 A year is a leap year if it is divisible by 400, or if it is divisible by 4 but not divisible by 100.
-Step Current Data Value / Operation Logic
-1 year = 2024 2024 % 4 = 0 Divisible by 4.
-2 2024 % 100 != 0 True It is not a century year.
-3 Leap-year condition True 2024 is a Leap Year.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | year = 2024 | 2024 % 4 = 0 | Divisible by 4. |
+| 2 | 2024 % 100 != 0 | True | It is not a century year. |
+| 3 | Leap-year condition | True | 2024 is a Leap Year. |
+
+```text
 1. Read the year from the user.
 2. Check whether the year is divisible by 400.
 3. If not, check whether it is divisible by 4 and not divisible by 100.

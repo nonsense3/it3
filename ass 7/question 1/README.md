@@ -32,13 +32,18 @@ Marks: 88.5
 
 ```text
 The dot (.) operator accesses the members of a structure variable.
-Step Current Data / Operation Logic
-1 struct Student Defines name, roll and marks
-members.
-2 Student s Creates a structure variable.
-3 s.name, s.roll, s.marks Assigns values to individual
-members.
-4 cout Displays the stored values.
+```
+
+### Working table
+
+| Step | Current Data / Operation | Logic |
+| --- | --- | --- |
+| 1 | struct Student | Defines name, roll and marks members. |
+| 2 | Student s | Creates a structure variable. |
+| 3 | s.name, s.roll, s.marks | Assigns values to individual members. |
+| 4 | cout | Displays the stored values. |
+
+```text
 1. The Student structure groups related data of different types.
 2. A variable s is declared using the structure type.
 3. Members are accessed with the dot operator.

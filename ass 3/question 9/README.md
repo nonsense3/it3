@@ -32,11 +32,17 @@ The number is Prime
 -
 A prime number has exactly two factors: 1 and itself. The program checks whether the number is divisible by any
 value from 2 to n/2.
-Step Current Data Value / Operation Logic
-1 n = 29 Check i = 2 29 % 2 != 0
-2 i = 3 to 14 Check divisibility No divisor is found.
-3 prime true 29 is Prime.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | n = 29 | Check i = 2 | 29 % 2 != 0 |
+| 2 | i = 3 to 14 | Check divisibility | No divisor is found. |
+| 3 | prime | true | 29 is Prime. |
+
+```text
 1. Read the number n.
 2. Assume the number is prime by setting prime to true.
 3. Numbers less than or equal to 1 are not prime.

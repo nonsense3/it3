@@ -31,11 +31,17 @@ Largest number = 42
 ```text
 -
 The program compares three numbers using if-else conditions and stores the greatest value in largest.
-Step Current Data Value / Operation Logic
-1 25, 42, 18 a=25, b=42, c=18 a is not largest.
-2 42 >= 25 and 42 >= 18 True b is the largest.
-3 largest 42 42 is displayed.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | 25, 42, 18 | a=25, b=42, c=18 | a is not largest. |
+| 2 | 42 &gt;= 25 and 42 &gt;= 18 | True | b is the largest. |
+| 3 | largest | 42 | 42 is displayed. |
+
+```text
 1. Declare three integer variables a, b, c and largest.
 2. Read the three numbers from the user.
 3. Compare a with b and c.

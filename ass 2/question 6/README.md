@@ -32,12 +32,18 @@ Fibonacci series: 0 1 1 2 3 5 8
 ```text
 Here the Fibonacci series is generated using a for loop. Each new term is obtained by adding the previous two
 terms.
-Step Current Data Value / Operation Logic
-1 a = 0, b = 1 Initial two Fibonacci values are assigned.
-2 cout << a Prints the current Fibonacci term.
-3 c = a + b Calculates the next term.
-4 a = b; b = c Moves the values forward for the next iteration.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | a = 0, b = 1 | Initial two Fibonacci values are assigned. |  |
+| 2 | cout &lt;&lt; a | Prints the current Fibonacci term. |  |
+| 3 | c = a + b | Calculates the next term. |  |
+| 4 | a = b; b = c | Moves the values forward for the next iteration. |  |
+
+```text
 1. The first two Fibonacci values are initialized as 0 and 1.
 2. The for loop runs for the number of terms entered by the user.
 3. The current value a is printed.
@@ -68,15 +74,21 @@ Fibonacci series: 0 1 1 2 3 5 8
 
 ```text
 The recursive function calls itself to calculate each Fibonacci term.
-Step Function Call Result Logic
-1 fibonacci(0) 0 Base case returns 0.
-2 fibonacci(1) 1 Base case returns 1.
-3 fibonacci(2) 1 fibonacci(1) + fibonacci(0).
-4 fibonacci(3) 2 fibonacci(2) + fibonacci(1).
-5 fibonacci(4) 3 fibonacci(3) + fibonacci(2).
-6 fibonacci(5) 5 fibonacci(4) + fibonacci(3).
-7 fibonacci(6) 8 fibonacci(5) + fibonacci(4).
+```
 
+### Working table
+
+| Step | Function Call | Result | Logic |
+| --- | --- | --- | --- |
+| 1 | fibonacci(0) | 0 | Base case returns 0. |
+| 2 | fibonacci(1) | 1 | Base case returns 1. |
+| 3 | fibonacci(2) | 1 | fibonacci(1) + fibonacci(0). |
+| 4 | fibonacci(3) | 2 | fibonacci(2) + fibonacci(1). |
+| 5 | fibonacci(4) | 3 | fibonacci(3) + fibonacci(2). |
+| 6 | fibonacci(5) | 5 | fibonacci(4) + fibonacci(3). |
+| 7 | fibonacci(6) | 8 | fibonacci(5) + fibonacci(4). |
+
+```text
 1. The function fibonacci(int n) is defined to calculate a Fibonacci term.
 2. If n is 0, the function returns 0. This is the first base case.
 3. If n is 1, the function returns 1. This is the second base case.

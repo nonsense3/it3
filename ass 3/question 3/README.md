@@ -31,11 +31,17 @@ The character is a Vowel
 ```text
 -
 The program checks the entered character against the five vowels in both lowercase and uppercase.
-Step Current Data Value / Operation Logic
-1 ch = E Input character Character E is stored.
-2 E == A/E/I/O/U True The vowel condition is satisfied.
-3 Output Vowel The character is a vowel.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | ch = E | Input character | Character E is stored. |
+| 2 | E == A/E/I/O/U | True | The vowel condition is satisfied. |
+| 3 | Output | Vowel | The character is a vowel. |
+
+```text
 1. Declare a character variable ch.
 2. Take one character as input.
 3. Compare it with a, e, i, o, u and their uppercase forms.

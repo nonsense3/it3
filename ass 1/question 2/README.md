@@ -30,12 +30,19 @@ Reversed String : OLLEH
 
 ```text
 -
-Step Current Character Position Logic
-1 H 0 First character of the string
-2 E 1 Second character of the string
-3 L 2 Third character of the string
-4 L 3 Fourth character of the string
-5 O 4 Last character of the string
+```
+
+### Working table
+
+| Step | Current Character | Position | Logic |
+| --- | --- | --- | --- |
+| 1 | H | 0 | First character of the string |
+| 2 | E | 1 | Second character of the string |
+| 3 | L | 2 | Third character of the string |
+| 4 | L | 3 | Fourth character of the string |
+| 5 | O | 4 | Last character of the string |
+
+```text
 1. Declare the string
 - char str[100]; creates a character array that can store the string.
 2. Read the string

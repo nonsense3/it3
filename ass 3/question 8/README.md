@@ -31,13 +31,19 @@ Reversed number = 54321
 ```text
 -
 The program extracts the last digit of the number and builds the reversed number digit by digit.
-Step Current Data Value / Operation Logic
-1 12345 digit = 5 reverse = 5
-2 1234 digit = 4 reverse = 54
-3 123 digit = 3 reverse = 543
-4 12 digit = 2 reverse = 5432
-5 1 digit = 1 reverse = 54321
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | 12345 | digit = 5 | reverse = 5 |
+| 2 | 1234 | digit = 4 | reverse = 54 |
+| 3 | 123 | digit = 3 | reverse = 543 |
+| 4 | 12 | digit = 2 | reverse = 5432 |
+| 5 | 1 | digit = 1 | reverse = 54321 |
+
+```text
 1. Declare n, reverse and digit.
 2. Take the number as input.
 3. Use n % 10 to extract the last digit.

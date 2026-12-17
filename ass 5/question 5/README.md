@@ -30,13 +30,18 @@ Sum of array elements = 30
 
 ```text
 The program calculates the sum of a predefined array by accumulating its values in a loop.
-Step Current Data Value / Operation Logic
-1 arr[5] 2, 4, 6, 8, 10 Defines the array.
-2 sum = 0 0 Initializes the sum.
-3 sum = sum + arr[i] 2, 6, 12, 20, 30 Adds each element
-successively.
-4 cout << sum 30 Displays the final sum.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | arr[5] | 2, 4, 6, 8, 10 | Defines the array. |
+| 2 | sum = 0 | 0 | Initializes the sum. |
+| 3 | sum = sum + arr[i] | 2, 6, 12, 20, 30 | Adds each element successively. |
+| 4 | cout &lt;&lt; sum | 30 | Displays the final sum. |
+
+```text
 1. The program declares and initializes an array of five integers.
 2. The sum variable starts at zero.
 3. The loop adds each array element to sum.

@@ -32,12 +32,19 @@ Price: 450.5
 
 ```text
 The program assigns values to the members of a Book structure and displays them.
-Step Current Data / Operation Logic
-1 struct Book Defines the id, title and price fields.
-2 Book b Declares a structure variable.
-3 b.id = 101 Assigns the book identifier.
-4 b.title, b.price Assigns title and price.
-5 cout Displays all member values.
+```
+
+### Working table
+
+| Step | Current Data / Operation | Logic |
+| --- | --- | --- |
+| 1 | struct Book | Defines the id, title and price fields. |
+| 2 | Book b | Declares a structure variable. |
+| 3 | b.id = 101 | Assigns the book identifier. |
+| 4 | b.title, b.price | Assigns title and price. |
+| 5 | cout | Displays all member values. |
+
+```text
 1. The Book structure stores three related fields.
 2. A Book variable b is created.
 3. Values are assigned using the dot operator.

@@ -31,12 +31,17 @@ Ankit Dey,25CS2031004
 ```text
 A user-defined power() function multiplies the base by itself the specified number
 of times.
-Step Current Data Value / Operation Logic
-1 result = 1 1 Initializes the product.
-2 Loop i = 1 to 5 6, 36, 216, 1296, 7776 Multiplies by 6 in each
-iteration.
-3 return result 7776 Returns the calculated power.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | result = 1 | 1 | Initializes the product. |
+| 2 | Loop i = 1 to 5 | 6, 36, 216, 1296, 7776 | Multiplies by 6 in each iteration. |
+| 3 | return result | 7776 | Returns the calculated power. |
+
+```text
 1. The function power() accepts a base and a non-negative integer exponent.
 2. The loop performs five multiplications for 6^5.
 3. The main function calls power(6, 5) and displays 7776.

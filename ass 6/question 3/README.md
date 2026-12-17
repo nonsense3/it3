@@ -31,14 +31,18 @@ Reversed string: retupmoC
 
 ```text
 The program reads a string and builds its reverse by traversing from the last character to the first.
-Step Current Data Value / Operation Logic
-1 text Computer Stores the input.
-2 text.length() 8 Finds the number of
-characters.
-3 Loop i = 7 to 0 retupmoC Appends characters in reverse
-order.
-4 cout retupmoC Displays the reversed text.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | text | Computer | Stores the input. |
+| 2 | text.length() | 8 | Finds the number of characters. |
+| 3 | Loop i = 7 to 0 | retupmoC | Appends characters in reverse order. |
+| 4 | cout | retupmoC | Displays the reversed text. |
+
+```text
 1. The input string is read using getline.
 2. The loop starts at the last valid character index.
 3. Each character is appended to reversed.

@@ -31,12 +31,17 @@ Length of string = 11
 
 ```text
 The program uses the length() member function to count characters, including spaces.
-Step Current Data Value / Operation Logic
-1 text Hello World Stores the entered string.
-2 text.length() 11 Counts all characters
-including the space.
-3 cout 11 Displays the string length.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | text | Hello World | Stores the entered string. |
+| 2 | text.length() | 11 | Counts all characters including the space. |
+| 3 | cout | 11 | Displays the string length. |
+
+```text
 1. getline reads the full string, including spaces.
 2. The length() function returns the number of characters.
 3. The resulting length is displayed using cout.

@@ -34,20 +34,25 @@ Consider the following array:
 Array: 45, 12, 78, 23, 9, 56
 The program compares the elements of the array and swaps them whenever the left element is greater than
 the right element. In this way, the smallest elements are moved towards the beginning of the array.
+```
 
+### Working table
 
-Step Current Comparison Array After Comparison Logic
-1 45 and 12 12, 45, 78, 23, 9, 56 45 > 12, so swap
-2 12 and 78 12, 45, 78, 23, 9, 56 12 < 78, no change
-3 12 and 23 12, 45, 78, 23, 9, 56 12 < 23, no change
-4 12 and 9 9, 45, 78, 23, 12, 56 12 > 9, so swap
-5 9 and 56 9, 45, 78, 23, 12, 56 9 < 56, no change
-6 45 and 23 9, 23, 78, 45, 12, 56 45 > 23, so swap
-7 23 and 12 9, 12, 78, 45, 23, 56 23 > 12, so swap
-8 78 and 45 9, 12, 45, 78, 23, 56 78 > 45, so swap
-9 45 and 23 9, 12, 23, 78, 45, 56 45 > 23, so swap
-10 78 and 45 9, 12, 23, 45, 78, 56 78 > 45, so swap
-11 78 and 56 9, 12, 23, 45, 56, 78 78 > 56, so swap
+| Step | Current Comparison | Array After Comparison | Logic |
+| --- | --- | --- | --- |
+| 1 | 45 and 12 | 12, 45, 78, 23, 9, 56 | 45 &gt; 12, so swap |
+| 2 | 12 and 78 | 12, 45, 78, 23, 9, 56 | 12 &lt; 78, no change |
+| 3 | 12 and 23 | 12, 45, 78, 23, 9, 56 | 12 &lt; 23, no change |
+| 4 | 12 and 9 | 9, 45, 78, 23, 12, 56 | 12 &gt; 9, so swap |
+| 5 | 9 and 56 | 9, 45, 78, 23, 12, 56 | 9 &lt; 56, no change |
+| 6 | 45 and 23 | 9, 23, 78, 45, 12, 56 | 45 &gt; 23, so swap |
+| 7 | 23 and 12 | 9, 12, 78, 45, 23, 56 | 23 &gt; 12, so swap |
+| 8 | 78 and 45 | 9, 12, 45, 78, 23, 56 | 78 &gt; 45, so swap |
+| 9 | 45 and 23 | 9, 12, 23, 78, 45, 56 | 45 &gt; 23, so swap |
+| 10 | 78 and 45 | 9, 12, 23, 45, 78, 56 | 78 &gt; 45, so swap |
+| 11 | 78 and 56 | 9, 12, 23, 45, 56, 78 | 78 &gt; 56, so swap |
+
+```text
 1. Declare the array
 - int arr[100]; creates an integer array that can store up to 100 elements.
 2. Read the number of elements

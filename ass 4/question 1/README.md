@@ -33,11 +33,17 @@ Absolute value of -25 = 25
 ```text
 The program demonstrates three standard mathematical functions and prints their
 results using cout.
-Step Current Data Value / Operation Logic
-1 sqrt(64.0) 8 Finds the square root of 64.
-2 pow(2.0, 5.0) 32 Raises 2 to the fifth power.
-3 abs(-25) 25 Returns the non-negative
-magnitude.
+```
+
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | sqrt(64.0) | 8 | Finds the square root of 64. |
+| 2 | pow(2.0, 5.0) | 32 | Raises 2 to the fifth power. |
+| 3 | abs(-25) | 25 | Returns the non-negative magnitude. |
+
+```text
 1. The cmath header provides sqrt() and pow().
 2. The cstdlib header provides the integer abs() overload.
 3. cout prints the calculated values on the screen.

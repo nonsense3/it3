@@ -65,20 +65,23 @@ The while loop copies each character one by one.
 Step 6: Add the null character
 *destination = '\0';
 The null character marks the end of the copied string.
-
-Step Character source points to destination stores
-1 H H H
-2 e e e
-3 l l l
-4 l l l
-5 o o o
-6 Space Space Space
-7 W W W
-8 o o o
-9 r r r
-10 l l l
-11 d d d
 ```
+
+### Working table
+
+| Step | Character | source points to | destination stores |
+| --- | --- | --- | --- |
+| 1 | H | H | H |
+| 2 | e | e | e |
+| 3 | l | l | l |
+| 4 | l | l | l |
+| 5 | o | o | o |
+| 6 | Space | Space | Space |
+| 7 | W | W | W |
+| 8 | o | o | o |
+| 9 | r | r | r |
+| 10 | l | l | l |
+| 11 | d | d | d |
 
 ### Transcription corrections
 

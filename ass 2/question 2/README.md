@@ -30,11 +30,17 @@ Roll No: 25CS2031004
 
 ```text
 The program prints the student's own name and roll number.
-Step Current Data Value / Operation Logic
-1 Ankit Dey The name is displayed using cout.
-2 25CS2031004 The roll number is displayed on the next line.
-3 return 0 Terminates the program.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | Ankit Dey | The name is displayed using cout. |  |
+| 2 | 25CS2031004 | The roll number is displayed on the next line. |  |
+| 3 | return 0 | Terminates the program. |  |
+
+```text
 1. The iostream header is included to use cout.
 2. cout prints the name Ankit Dey.
 3. A newline character moves the output to the next line.

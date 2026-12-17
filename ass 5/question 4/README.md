@@ -31,13 +31,19 @@ Largest element = 67
 
 ```text
 The program compares the elements of an array and keeps track of the largest value found.
-Step Current Data Value / Operation Logic
-1 largest = arr[0] 12 Starts with the first element.
-2 Compare arr[1] 45 Updates largest to 45.
-3 Compare arr[2] 23 Keeps largest at 45.
-4 Compare arr[3] 67 Updates largest to 67.
-5 Compare arr[4] 34 Keeps largest at 67.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | largest = arr[0] | 12 | Starts with the first element. |
+| 2 | Compare arr[1] | 45 | Updates largest to 45. |
+| 3 | Compare arr[2] | 23 | Keeps largest at 45. |
+| 4 | Compare arr[3] | 67 | Updates largest to 67. |
+| 5 | Compare arr[4] | 34 | Keeps largest at 67. |
+
+```text
 1. The user enters five integers into an array.
 2. The first value is assigned to largest.
 3. A loop compares each remaining value with largest.

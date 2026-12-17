@@ -30,11 +30,17 @@ Array elements: 10 20 30 40 50
 
 ```text
 The program displays the values of a predefined integer array using a for loop.
-Step Current Data Value / Operation Logic
-1 arr[5] 10, 20, 30, 40, 50 Initializes five array elements.
-2 i = 0 to 4 Five iterations Visits every valid array index.
-3 cout << arr[i] 10 20 30 40 50 Prints each element in order.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | arr[5] | 10, 20, 30, 40, 50 | Initializes five array elements. |
+| 2 | i = 0 to 4 | Five iterations | Visits every valid array index. |
+| 3 | cout &lt;&lt; arr[i] | 10 20 30 40 50 | Prints each element in order. |
+
+```text
 1. An integer array with five values is declared.
 2. The loop starts at index 0 and ends at index 4.
 3. Each value is accessed through arr[i] and printed with cout.

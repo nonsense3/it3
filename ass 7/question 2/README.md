@@ -31,13 +31,18 @@ Student 2: Rahul, 1005
 
 ```text
 A single structure definition can create several independent variables.
-Step Current Data / Operation Logic
-1 struct Student Defines a reusable structure type.
-2 Student s1 Creates and initializes the first student.
-3 Student s2 Creates and initializes the second
-student.
-4 s1 and s2 Hold separate values in the same
-member layout.
+```
+
+### Working table
+
+| Step | Current Data / Operation | Logic |
+| --- | --- | --- |
+| 1 | struct Student | Defines a reusable structure type. |
+| 2 | Student s1 | Creates and initializes the first student. |
+| 3 | Student s2 | Creates and initializes the second student. |
+| 4 | s1 and s2 | Hold separate values in the same member layout. |
+
+```text
 1. Student is defined once.
 2. Two independent variables, s1 and s2, use the same structure.
 3. Each variable stores its own name and roll.

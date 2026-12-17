@@ -34,12 +34,19 @@ Sum of array elements = 150
 Consider the following array:
 Array: 10, 20, 30, 40, 50
 The program uses a pointer to access each element of the array and calculate their sum.
-Step Current Element Pointer Points To Sum Logic
-1 10 10 10 sum = 0 + 10
-2 20 20 30 sum = 10 + 20
-3 30 30 60 sum = 30 + 30
-4 40 40 100 sum = 60 + 40
-5 50 50 150 sum = 100 + 50
+```
+
+### Working table
+
+| Step | Current Element | Pointer Points To | Sum | Logic |
+| --- | --- | --- | --- | --- |
+| 1 | 10 | 10 | 10 | sum = 0 + 10 |
+| 2 | 20 | 20 | 30 | sum = 10 + 20 |
+| 3 | 30 | 30 | 60 | sum = 30 + 30 |
+| 4 | 40 | 40 | 100 | sum = 60 + 40 |
+| 5 | 50 | 50 | 150 | sum = 100 + 50 |
+
+```text
 1. Declare the array
 - int arr[100]; creates an integer array to store the elements.
 2. Read the number of elements

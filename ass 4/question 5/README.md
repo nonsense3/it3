@@ -32,14 +32,18 @@ After swapping: 20 10
 ```text
 The user-defined swapNumbers() function uses the XOR operator to exchange two
 integers without a third variable.
-Step Current Data Value / Operation Logic
-1 a = 10, b = 20 Initial values Stores both numbers.
-2 a = a ^ b a = 30 Combines values using
-bitwise XOR.
-3 b = a ^ b b = 10 Restores the original value of
-a in b.
-4 a = a ^ b a = 20 Restores the original value of
-b in a.
+```
+
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | a = 10, b = 20 | Initial values | Stores both numbers. |
+| 2 | a = a ^ b | a = 30 | Combines values using bitwise XOR. |
+| 3 | b = a ^ b | b = 10 | Restores the original value of a in b. |
+| 4 | a = a ^ b | a = 20 | Restores the original value of b in a. |
+
+```text
 1. The function accepts both variables by reference, so the originals are modified.
 2. The XOR operator swaps integer values without a temporary variable.
 3. The if condition skips unnecessary XOR operations when values are equal.

@@ -31,12 +31,19 @@ Factorial = 120
 ```text
 -
 The program calculates factorial by multiplying all integers from 1 to the entered number.
-Step Current Data Value / Operation Logic
-1 i = 1 1 × 1 factorial = 1
-2 i = 2 1 × 2 factorial = 2
-3 i = 3 2 × 3 factorial = 6
-4 i = 4 6 × 4 factorial = 24
-5 i = 5 24 × 5 factorial = 120
+```
+
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | i = 1 | 1 × 1 | factorial = 1 |
+| 2 | i = 2 | 1 × 2 | factorial = 2 |
+| 3 | i = 3 | 2 × 3 | factorial = 6 |
+| 4 | i = 4 | 6 × 4 | factorial = 24 |
+| 5 | i = 5 | 24 × 5 | factorial = 120 |
+
+```text
 1. Declare n and initialize factorial to 1.
 2. Read the number from the user.
 3. Use a for loop from 1 to n.

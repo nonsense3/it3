@@ -35,12 +35,18 @@ Division = 4
 ```text
 Separate user-defined functions perform addition, subtraction, multiplication, and
 division.
-Step Current Data Value / Operation Logic
-1 add(20, 5) 25 Adds both numbers.
-2 subtract(20, 5) 15 Subtracts the second number.
-3 multiply(20, 5) 100 Multiplies the numbers.
-4 divide(20, 5) 4 Divides the first number by
-the second.
+```
+
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | add(20, 5) | 25 | Adds both numbers. |
+| 2 | subtract(20, 5) | 15 | Subtracts the second number. |
+| 3 | multiply(20, 5) | 100 | Multiplies the numbers. |
+| 4 | divide(20, 5) | 4 | Divides the first number by the second. |
+
+```text
 1. The program reads two numbers using cin.
 2. Each arithmetic operation is implemented as a separate function.
 3. Before division, the program checks that the divisor is not zero.

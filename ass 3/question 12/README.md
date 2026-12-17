@@ -31,13 +31,19 @@ Sum of digits = 15
 ```text
 -
 The program extracts each digit from the number and adds the digits until the number becomes zero.
-Step Current Data Value / Operation Logic
-1 12345 digit = 5 sum = 5
-2 1234 digit = 4 sum = 9
-3 123 digit = 3 sum = 12
-4 12 digit = 2 sum = 14
-5 1 digit = 1 sum = 15
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | 12345 | digit = 5 | sum = 5 |
+| 2 | 1234 | digit = 4 | sum = 9 |
+| 3 | 123 | digit = 3 | sum = 12 |
+| 4 | 12 | digit = 2 | sum = 14 |
+| 5 | 1 | digit = 1 | sum = 15 |
+
+```text
 1. Declare n, digit and initialize sum to 0.
 2. Take the number as input.
 3. Extract the last digit using n % 10.

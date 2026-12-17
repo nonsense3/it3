@@ -36,12 +36,19 @@ Marks: 92.5
 
 ```text
 The program reads student details from the keyboard into structure members.
-Step Current Data / Operation Logic
-1 Student s Creates a record for one student.
-2 getline(cin, s.name) Reads a name containing spaces.
-3 cin >> s.roll Reads the roll number.
-4 cin >> s.marks Reads marks.
-5 cout Prints the entered information.
+```
+
+### Working table
+
+| Step | Current Data / Operation | Logic |
+| --- | --- | --- |
+| 1 | Student s | Creates a record for one student. |
+| 2 | getline(cin, s.name) | Reads a name containing spaces. |
+| 3 | cin &gt;&gt; s.roll | Reads the roll number. |
+| 4 | cin &gt;&gt; s.marks | Reads marks. |
+| 5 | cout | Prints the entered information. |
+
+```text
 1. A Student structure is declared with three members.
 2. getline reads the complete student name.
 3. cin reads the numeric roll number and marks.

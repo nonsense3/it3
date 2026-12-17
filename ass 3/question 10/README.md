@@ -32,12 +32,18 @@ The number is a Palindrome
 -
 The program reverses the entered number and compares it with the original number. If both are equal, the
 number is a palindrome.
-Step Current Data Value / Operation Logic
-1 121 digit = 1 reverse = 1
-2 12 digit = 2 reverse = 12
-3 1 digit = 1 reverse = 121
-4 Original vs Reverse 121 = 121 Palindrome.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | 121 | digit = 1 | reverse = 1 |
+| 2 | 12 | digit = 2 | reverse = 12 |
+| 3 | 1 | digit = 1 | reverse = 121 |
+| 4 | Original vs Reverse | 121 = 121 | Palindrome. |
+
+```text
 1. Store the entered number in original.
 2. Extract each digit using the modulus operator.
 3. Construct the reversed number.

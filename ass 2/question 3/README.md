@@ -31,15 +31,17 @@ Your age is: 19
 
 ```text
 The program uses the cin object to take an integer input from the user.
-Step Current Data Value / Operation Logic
-1 age An integer variable used to store the user's input.
-2 cin >> age
-Takes the age from the
-keyboard and stores it in
-age.
+```
 
-3 cout Displays the entered age.
+### Working table
 
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | age | An integer variable used to store the user's input. |  |
+| 2 | cin &gt;&gt; age | Takes the age from the keyboard and stores it in age. |  |
+| 3 | cout | Displays the entered age. |  |
+
+```text
 1. The variable age is declared as an integer.
 2. cout asks the user to enter an age.
 3. cin >> age reads the value entered by the user.

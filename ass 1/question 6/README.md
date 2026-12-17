@@ -26,21 +26,20 @@ Ankit Dey,25CS2031004
 Enter a string: Hello World
 Original string = Hello World
 Copied string = Hello World
+```
 
+### Working table
 
-
-
-Working Table
 For input HELLO:
 
-Step Character *p1 Copied to *p2 Result in str2
-1 H H H
-2 E E HE
-3 L L HEL
-4 L L HELL
-5 O O HELLO
-6 \0 \0 End of string
-```
+| Step | Character &#42;p1 | Copied to &#42;p2 | Result in str2 |
+| --- | --- | --- | --- |
+| 1 | H | H | H |
+| 2 | E | E | HE |
+| 3 | L | L | HEL |
+| 4 | L | L | HELL |
+| 5 | O | O | HELLO |
+| 6 | &#92;0 | &#92;0 | End of string |
 
 ### Explanation and walkthrough from the PDF
 

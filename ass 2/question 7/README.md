@@ -31,12 +31,18 @@ Sum = 60
 
 ```text
 The program reads two numbers and calculates their sum.
-Step Current Data Value / Operation Logic
-1 a, b Input values Store the two input numbers.
-2 cin >> a >> b 25 and 35 Reads both numbers from the user.
-3 sum = a + b 60 Adds the two numbers.
-4 cout << sum 60 Displays the calculated sum.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | a, b | Input values | Store the two input numbers. |
+| 2 | cin &gt;&gt; a &gt;&gt; b | 25 and 35 | Reads both numbers from the user. |
+| 3 | sum = a + b | 60 | Adds the two numbers. |
+| 4 | cout &lt;&lt; sum | 60 | Displays the calculated sum. |
+
+```text
 1. Three integer variables a, b, and sum are declared.
 2. The user enters two numbers using cin.
 3. The expression a + b calculates their sum.

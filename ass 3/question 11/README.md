@@ -32,12 +32,18 @@ The number is an Armstrong Number
 -
 For this program, the entered three-digit number is checked by adding the cubes of its digits. If the sum equals the
 original number, it is an Armstrong number.
-Step Current Data Value / Operation Logic
-1 153 digit = 3 sum = 27
-2 15 digit = 5 sum = 27 + 125 = 152
-3 1 digit = 1 sum = 152 + 1 = 153
-4 Original vs Sum 153 = 153 Armstrong Number.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | 153 | digit = 3 | sum = 27 |
+| 2 | 15 | digit = 5 | sum = 27 + 125 = 152 |
+| 3 | 1 | digit = 1 | sum = 152 + 1 = 153 |
+| 4 | Original vs Sum | 153 = 153 | Armstrong Number. |
+
+```text
 1. Store the entered number in original.
 2. Extract each digit using n % 10.
 3. Add the cube of each digit to sum.

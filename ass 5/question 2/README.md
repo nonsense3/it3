@@ -31,11 +31,17 @@ Stored elements: 5 10 15 20 25
 
 ```text
 The program accepts five integers from the user, stores them in an array, and displays the stored values.
-Step Current Data Value / Operation Logic
-1 int arr[5] Five positions Creates space for five integers.
-2 cin >> arr[i] 5, 10, 15, 20, 25 Stores the entered values.
-3 cout << arr[i] 5 10 15 20 25 Displays the stored elements.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | int arr[5] | Five positions | Creates space for five integers. |
+| 2 | cin &gt;&gt; arr[i] | 5, 10, 15, 20, 25 | Stores the entered values. |
+| 3 | cout &lt;&lt; arr[i] | 5 10 15 20 25 | Displays the stored elements. |
+
+```text
 1. The array arr can hold five integer values.
 2. The first for loop reads each element using cin.
 3. The second for loop prints the values from the array.

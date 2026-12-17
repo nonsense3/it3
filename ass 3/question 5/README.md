@@ -41,14 +41,20 @@ Multiplication Table of 5:
 ```text
 -
 The program uses a for loop to multiply the given number by values from 1 to 10.
-Step Current Data Value / Operation Logic
-1 i = 1 5 × 1 = 5 First table value.
-2 i = 2 5 × 2 = 10 Second table value.
-3 i = 3 5 × 3 = 15 Third table value.
-4 i = 4 5 × 4 = 20 Next value is printed.
-5 i = 5 5 × 5 = 25 Loop continues.
-6 i = 6 to 10 30 to 50 Remaining values are printed.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | i = 1 | 5 × 1 = 5 | First table value. |
+| 2 | i = 2 | 5 × 2 = 10 | Second table value. |
+| 3 | i = 3 | 5 × 3 = 15 | Third table value. |
+| 4 | i = 4 | 5 × 4 = 20 | Next value is printed. |
+| 5 | i = 5 | 5 × 5 = 25 | Loop continues. |
+| 6 | i = 6 to 10 | 30 to 50 | Remaining values are printed. |
+
+```text
 1. Read the number n.
 2. Start a for loop from 1.
 3. Continue the loop while i is less than or equal to 10.

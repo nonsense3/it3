@@ -32,13 +32,18 @@ Average = 30
 
 ```text
 The program uses a for loop to add five array elements and divides the sum by five to find the average.
-Step Current Data Value / Operation Logic
-1 sum = 0 0 Initializes the accumulator.
-2 sum += arr[i] 150 Adds all five values.
-3 sum / 5.0 30 Calculates the arithmetic
-mean.
-4 cout 150 and 30 Displays sum and average.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | sum = 0 | 0 | Initializes the accumulator. |
+| 2 | sum += arr[i] | 150 | Adds all five values. |
+| 3 | sum / 5.0 | 30 | Calculates the arithmetic mean. |
+| 4 | cout | 150 and 30 | Displays sum and average. |
+
+```text
 1. The program takes five integers as input.
 2. The for loop adds each entered value to sum.
 3. Dividing by 5.0 calculates the average as a floating-point value.

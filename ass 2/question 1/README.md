@@ -30,12 +30,18 @@ Hello World
 
 ```text
 Consider the program that displays the message Hello World.
-Step Current Data Value / Operation Logic
-1 cout Displays the required text on the screen.
-2 "Ankit Dey,25CS2031004" Prints the student's name and roll number.
-3 "Hello World" Prints the Hello World message.
-4 return 0 Ends the program successfully.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | cout | Displays the required text on the screen. |  |
+| 2 | "Ankit Dey,25CS2031004" | Prints the student's name and roll number. |  |
+| 3 | "Hello World" | Prints the Hello World message. |  |
+| 4 | return 0 | Ends the program successfully. |  |
+
+```text
 1. The program includes the iostream header file for input and output operations.
 2. using namespace std allows the use of cout without writing std::cout.
 3. cout is used to display the name, roll number, and Hello World message.

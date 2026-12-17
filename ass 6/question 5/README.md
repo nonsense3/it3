@@ -31,14 +31,18 @@ Number of words = 5
 
 ```text
 The program uses stringstream to separate whitespace-delimited words and count them.
-Step Current Data Value / Operation Logic
-1 text I love learning C++
-programming
-Reads the complete sentence.
-2 stringstream stream(text) Input stream Splits the text on whitespace.
-3 while (stream >> word) 5 iterations Extracts one word each time.
-4 count 5 Stores the number of words.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | text | I love learning C++ programming | Reads the complete sentence. |
+| 2 | stringstream stream(text) | Input stream | Splits the text on whitespace. |
+| 3 | while (stream &gt;&gt; word) | 5 iterations | Extracts one word each time. |
+| 4 | count | 5 | Stores the number of words. |
+
+```text
 1. getline reads the full sentence.
 2. stringstream allows words to be extracted using >>.
 3. Each successful extraction increases count by one.

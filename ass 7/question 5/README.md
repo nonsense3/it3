@@ -32,13 +32,19 @@ Marks: 90.5
 
 ```text
 A structure variable is passed to a function as a read-only reference.
-Step Current Data / Operation Logic
-1 struct Student Defines the student record.
-2 Student s Creates and initializes a student.
-3 displayStudent(s) Passes the structure to a function.
-4 const Student &s Receives the structure without copying
-it.
-5 cout Displays its members inside the function.
+```
+
+### Working table
+
+| Step | Current Data / Operation | Logic |
+| --- | --- | --- |
+| 1 | struct Student | Defines the student record. |
+| 2 | Student s | Creates and initializes a student. |
+| 3 | displayStudent(s) | Passes the structure to a function. |
+| 4 | const Student &amp;s | Receives the structure without copying it. |
+| 5 | cout | Displays its members inside the function. |
+
+```text
 1. The Student structure stores name, roll and marks.
 2. The main function initializes a structure variable.
 3. displayStudent(s) passes the record to a function.

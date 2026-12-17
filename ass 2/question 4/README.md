@@ -34,12 +34,18 @@ Marks = 85.5
 
 ```text
 The program takes more than one input from the user using cin.
-Step Current Data Value / Operation Logic
-1 name Stores the user's name.
-2 age Stores the user's age.
-3 marks Stores the user's marks.
-4 cin >> age >> marks Reads two values in a single statement.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | name | Stores the user's name. |  |
+| 2 | age | Stores the user's age. |  |
+| 3 | marks | Stores the user's marks. |  |
+| 4 | cin &gt;&gt; age &gt;&gt; marks | Reads two values in a single statement. |  |
+
+```text
 1. Three variables are declared: name, age, and marks.
 2. cin is used to read the name from the user.
 3. cin >> age >> marks reads two inputs consecutively.

@@ -32,11 +32,17 @@ The number is Even
 -
 The program checks whether the entered number is divisible by 2. If the remainder is 0, the number is even;
 otherwise, it is odd.
-Step Current Data Value / Operation Logic
-1 n = 24 24 % 2 = 0 Condition is true, so the number is Even.
-2 n % 2 == 0 True The if statement executes.
-3 Output Even The result is displayed.
+```
 
+### Working table
+
+| Step | Current Data | Value / Operation | Logic |
+| --- | --- | --- | --- |
+| 1 | n = 24 | 24 % 2 = 0 | Condition is true, so the number is Even. |
+| 2 | n % 2 == 0 | True | The if statement executes. |
+| 3 | Output | Even | The result is displayed. |
+
+```text
 1. Declare an integer variable n.
 2. Take the number as input using cin.
 3. Use the modulus operator (%) to find the remainder after division by 2.
