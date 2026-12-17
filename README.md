@@ -21,14 +21,14 @@ Total: **46 question folders and 47 programs** (6 C and 41 C++).
 ```text
 ass 1/
   README.md
-  question 1/
+  Find Second Largest Element/
     main.c
     README.md
 ass 2/
-  question 1/
+  Find Second Largest Element/
     main.cpp
     README.md
-  question 6/
+  Fibonacci Series With and Without Recursion/
     without_recursion.cpp
     with_recursion.cpp
     README.md
@@ -36,14 +36,14 @@ ass 2/
 ass 7/
 ```
 
-Each question has its original prompt, standalone source file(s), compilation commands, sample session, and explanation in `README.md`. Assignment 2, question 6 contains two independent programs for the two Fibonacci implementations.
+Folders are named after their question topics. Each question has its original prompt, standalone source file(s), compilation commands, sample session, and explanation in `README.md`. Assignment 2, question 6 contains two independent programs for the two Fibonacci implementations.
 
 ## Build and run
 
 Install GCC/G++ (for example, MinGW on Windows), open a question folder, and run its documented commands. Each source file has its own `main` function and must be compiled separately.
 
 ```powershell
-cd "ass 1/question 1"
+cd "ass 1/Find Second Largest Element"
 gcc -std=c11 -Wall -Wextra main.c -o main.exe
 .\main.exe
 ```
